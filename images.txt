@@ -1,5 +1,8 @@
---platform=linux/amd64 bladex/sentinel-dashboard:1.8.10
---platform=linux/arm64 bladex/sentinel-dashboard:1.8.10
+--platform=linux/amd64 zookeeper:3.9.7
+--platform=linux/arm64/v8 zookeeper:3.9.7
+
+#--platform=linux/amd64 bladex/sentinel-dashboard:1.8.10
+#--platform=linux/arm64 bladex/sentinel-dashboard:1.8.10
 
 #--platform=linux/amd64 danielqsj/kafka-exporter:v1.11.0
 #--platform=linux/arm64 danielqsj/kafka-exporter:v1.11.0
